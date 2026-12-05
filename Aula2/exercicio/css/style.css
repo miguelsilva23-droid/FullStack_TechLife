@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family: Arial;
+
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    color:white;
+}
+
+p{
+    color: white;
+}
+span{
+    color: yellow;
+}
+
+a{
+    display: inline-block;
+    color:#332200;
+    background: #febe01;
+    padding: 10px;
+    border-radius:4px ;
+    text-decoration: none;
+
+}
+.veiculo{
+    background-color: #111;
+    width: 900px;
+    height:80px;
+    padding: 30px;
+    border:10px solid black;
+    margin:20px;
+}
+

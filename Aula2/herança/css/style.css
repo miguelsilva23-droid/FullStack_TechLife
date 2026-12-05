@@ -1,0 +1,21 @@
+body{
+    color:seagreen;
+    font-size: 20px;
+}
+
+a{
+    color: inherit;
+}
+
+span,
+a,
+strong{
+    border:1px solid rgba(0,0,0,0.5);
+}
+
+h1,
+p,
+h2,
+div{
+    border:1px solid rgba(255,0,0,0.5);
+}
